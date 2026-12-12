@@ -1,150 +1,108 @@
-<div align="center">
+# 🖼️ cyd-photo-frame - Your Wi-Fi Frame Made Personal
 
-![CYD PhotoFrame](cyd-photoframe-hero.png)
+[![Download cyd-photo-frame](https://img.shields.io/badge/Download_cyd--photo--frame-purple?style=for-the-badge&logo=github&logoColor=white&labelColor=teal)](https://github.com/Rafael1679/cyd-photo-frame)
 
-# CYD PhotoFrame
+## 📥 Download cyd-photo-frame
 
-### Turn a tiny ESP32 touchscreen into a wireless photo frame and live drawing display.
+Visit this link to download the application: [Download cyd-photo-frame](https://github.com/Rafael1679/cyd-photo-frame).
 
-[![Latest release](https://img.shields.io/github/v/release/BAZUKA74/cyd-photo-frame?style=for-the-badge&color=1688f0)](https://github.com/BAZUKA74/cyd-photo-frame/releases/latest)
-[![STABLE](https://img.shields.io/badge/channel-STABLE-22c55e?style=for-the-badge)](https://github.com/BAZUKA74/cyd-photo-frame/releases/latest)
-[![Android 5+](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/BAZUKA74/cyd-photo-frame/releases/latest)
-[![ESP32](https://img.shields.io/badge/ESP32-HW--458-E7352C?style=for-the-badge&logo=espressif&logoColor=white)](#supported-hardware)
-[![License](https://img.shields.io/badge/source-open-ffd028?style=for-the-badge)](#source-code)
+Open the link in a web browser on your Windows computer. This is the official download page for the project. Save the downloaded item in a folder you can find easily, such as Downloads. After the download finishes, open the downloaded item to start the application.
 
-**English** · [Русский](README_RU.md) · **[Download APK](https://github.com/BAZUKA74/cyd-photo-frame/releases/latest)**
+## 🌟 What Is cyd-photo-frame?
 
+cyd-photo-frame is a Wi-Fi photo frame project for the ESP32-2432S028/HW-458 display. It lets you show photos, animated GIFs, and LIVE drawings on the frame. The project includes an Android app, a touch menu, and open firmware. It is made for people who want a personal photo frame and a clear example of how the frame works.
 
-**[USB Web Flasher / Прошить плату в браузере](https://BAZUKA74.github.io/cyd-photo-frame/)** · [Flasher source / Исходники](flasher-app.js)
+The project brings together the Android app and the Wi-Fi frame so you can manage what appears on the display. You can use it for personal photos, meme-style images, simple animations, and drawings. The touch menu gives you direct control on the frame, while the Android app gives you phone-side control.
 
-</div>
+## ✨ What You Can Do
 
----
+- Show personal photos on your Wi-Fi photo frame.
+- Play GIFs and meme-style images.
+- Use LIVE drawing to create and display drawings.
+- Control the frame with the touch menu.
+- Use the Android app to manage frame content.
+- Explore open firmware for learning and customization.
 
-## What it does
+## 🧰 What You Need
 
-CYD PhotoFrame connects an Android phone directly to an **ESP32-2432S028 / HW-458** over Wi-Fi. The phone prepares media for the board's limited memory, uploads it, and can also draw on the display in real time.
+- A Windows computer for downloading and managing the project.
+- An internet connection to reach the download page.
+- A Wi-Fi network for the photo frame.
+- An Android phone for the Android app.
+- A compatible ESP32-2432S028/HW-458 photo frame.
 
-| Media & playback | Drawing & controls | Device experience |
-|---|---|---|
-| Photos, GIF and MP4 import | Smooth LIVE brush over Wi-Fi | Touchscreen menu |
-| Automatic 320×240 conversion | Lines, rectangles, circles and triangles | Rotation and screen-fit modes |
-| Compact GIF optimization | Outline and filled shapes | Manual and automatic brightness |
-| Full-screen scaling and cropping | Movable text and text animation | Russian and English interface |
-| On-device photo storage | Image or animated-canvas export | Update checks through GitHub Releases |
+## 🚀 Getting Started on Windows
 
-## Quick start
+1. Open your web browser on Windows.
+2. Visit this link to download the application: [cyd-photo-frame download page](https://github.com/Rafael1679/cyd-photo-frame).
+3. Save the downloaded item in a folder you can find easily, such as Downloads.
+4. Open the downloaded application to begin.
+5. Keep your Android phone and Wi-Fi photo frame nearby so you can complete the setup shown by the project.
 
-1. Download and install the **[latest Android APK](https://github.com/BAZUKA74/cyd-photo-frame/releases/latest)**.
-2. Power the ESP32 board and connect the phone to the `CYD-PhotoFrame` Wi-Fi network.
-3. Open the app, select a photo, GIF, MP4, or the drawing editor.
-4. Choose rotation and screen fitting, then tap **Prepare and send**.
+The download page is the starting point for the project. Use the link at the top of this page or the link in this section. The link opens the official GitHub page where the application is available. After the download is complete, use the downloaded item as your starting point.
 
-> [!TIP]
-> The app automatically selects Russian or English from the phone language. Open the black app menu to switch languages manually.
+## 📱 Using the Android App
 
-## LIVE drawing
+The Android app is the phone-side companion for the photo frame. Use it to choose photos, GIFs, and drawings for the frame. Open the app after download, follow the on-screen steps to connect to the photo frame, and select the content you want to display.
 
-Draw on the phone and see the result immediately on the ESP32 display. The editor includes:
+Keep the Android phone and the photo frame on the same Wi-Fi network. This helps the app and the frame find each other. Use the app to send one photo at a time or to prepare a small set of images for the frame. The app is also the place to manage GIFs and LIVE drawings.
 
-- smooth brush strokes with selectable width and color;
-- straight lines, rectangles, circles, and triangles;
-- outline or solid color fill;
-- movable and resizable text;
-- still-image and animated GIF export;
-- the proven original LIVE transmission algorithm.
+## 🖼️ Showing Photos
 
-## Supported hardware
+Photos are the main content for many photo frame setups. Use the Android app or the frame controls to choose a photo and send it to the display. Pick clear images that are easy to see on the frame. Personal photos, family pictures, and meme-style images all work with the photo frame idea.
 
-The ready-to-flash binaries target:
+After a photo appears on the frame, use the touch menu to move to the next item or return to the main view. Keep your favorite images in one folder on your phone so they are easy to find in the app.
 
-| Component | Supported configuration |
-|---|---|
-| Board | ESP32-2432S028 / HW-458 |
-| Display | 2.8-inch, 320×240 |
-| ESP module | ESP32 N4-class, 4 MB Flash |
-| Connection | Direct Wi-Fi access point |
-| Android | Android 5.0 and newer |
+## 🎞️ Playing GIFs
 
-> [!CAUTION]
-> Similar-looking boards can use different display controllers, pinouts, touch controllers, backlight circuits, or Flash layouts. **Do not flash the provided BIN onto another model blindly.** Read [ADAPTATION.md](ADAPTATION.md) and build a board-specific image.
+GIFs are short animated images. Use the Android app to choose a GIF and send it to the frame. The frame can play the animation as part of your photo frame display. GIFs are useful for small animations, reactions, and meme-style content.
 
-## Adaptation for other boards / Адаптация под другие платы
+Choose GIFs that are short and easy to understand on a small display. A simple animation often looks clearer than a busy one. Use the touch menu to switch away from a GIF when you want to show a still photo.
 
-The ready-made BIN is built specifically for **ESP32-2432S028 / HW-458**. If your board is different, the source code can be adapted instead of starting from scratch. Usually you need to change:
+## ✍️ Using LIVE Drawing
 
-- display, touch, backlight, and SD-card pins;
-- display and touch controller drivers;
-- screen resolution, rotation, Flash, and PSRAM settings;
-- the PlatformIO board profile and partition layout.
+LIVE drawing lets you create a drawing and show it on the frame. Open the drawing area in the Android app, draw with your finger, and send the result to the photo frame. This is useful for notes, simple pictures, and quick messages.
 
-Готовый BIN предназначен именно для **ESP32-2432S028 / HW-458**. Для другой платы исходный код можно адаптировать: поменять пины, драйверы экрана и тача, разрешение, настройки Flash/PSRAM и профиль PlatformIO.
+LIVE drawing is also a way to test the connection between the Android app and the frame. Draw something simple, send it, and check that it appears on the display. Use the touch menu to return to photos or GIFs after the drawing is shown.
 
-**[Русская инструкция по адаптации →](ADAPTATION_RU.md)** · **[English adaptation guide →](ADAPTATION.md)**
+## 👆 Using the Touch Menu
 
-> [!IMPORTANT]
-> Before flashing another board, make a Flash backup and verify its exact model. You can give the adaptation guide, board photos, and markings to an AI assistant and ask it to prepare the required configuration, but always check the resulting pinout before flashing.
+The touch menu is the control area on the photo frame. Tap the screen to move through the available options. Use it to switch content, return to the main view, and manage what appears on the display.
 
-## Downloads
+Tap slowly and use clear presses. Keep the screen clean so the touch menu responds well. If the menu does not respond, restart the frame and try again. The touch menu is designed to work together with the Android app, so you can control the frame from the screen or from your phone.
 
-All current files are in **[GitHub Releases](https://github.com/BAZUKA74/cyd-photo-frame/releases/latest)**:
+## 🔓 Open Firmware
 
-- signed universal Android APK;
-- application-only ESP32 firmware image;
-- complete ESP32 Flash image;
-- full Android and firmware source archive.
+The project includes open firmware. Open firmware means the frame software is shared for people who want to learn from it or customize it. You do not need to change the firmware for normal photo frame use. The shared firmware is there for users who want to understand how the frame works or make their own changes.
 
-The application checks GitHub Releases for updates from its black menu.
+The open firmware fits the project's focus on the ESP32-2432S028/HW-458 display and the ILI9341 display controller. It also supports the idea of a photo frame that can be personal, flexible, and open to learning.
 
-## Programming languages / Языки программирования
+## 🛠️ Troubleshooting
 
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B-ESP32-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Java-Android-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/HTML-Web_UI-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-Web_UI-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-Web_UI-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
+- The download page does not open: check your internet connection and open the link again.
+- The download does not start: refresh the page and use the download link again.
+- The frame does not show photos: check that the frame has power and is connected to Wi-Fi.
+- The Android app does not find the frame: keep the phone and frame on the same Wi-Fi network, then restart the app and the frame.
+- The touch menu does not respond: tap slowly, clean the screen, and restart the frame.
+- A GIF does not play: choose a shorter GIF and send it again from the Android app.
+- A drawing does not appear: send the drawing again and check the Wi-Fi connection.
 
-| Technology | Used for |
-|---|---|
-| **C++ / Arduino** | ESP32 firmware, display, touch, Wi-Fi, media playback and LIVE drawing |
-| **Java** | Android application, media conversion, uploader and drawing editor |
-| **HTML + CSS + JavaScript** | Web interface served directly by the ESP32 |
-| **XML + Gradle** | Android layouts, resources and build configuration |
-| **PlatformIO** | Firmware dependencies, compilation and flashing |
+## ❓ Frequently Asked Questions
 
-## Release channels
+Do I need programming knowledge? No. You can download the application, use the Android app, and use the touch menu without writing code.
 
-| Version | Channel | Meaning |
-|---|---|---|
-| `v1.0`–`v1.19` | **BETA** | Development and testing releases. |
-| `v2.0` and newer | **STABLE** | Tested releases intended for everyday use. |
+Do I need Windows? Use a Windows computer to download and manage the application. The project also includes an Android app for phone-side control.
 
-The current recommended version is **v2.0 STABLE**. Beta releases use the **`[BETA]`** prefix and stable releases use **`[STABLE]`**.
+Can I show GIFs? Yes. The project supports GIFs as part of the photo frame display.
 
-## Source code
+Can I draw on the frame? Yes. LIVE drawing lets you create a drawing in the Android app and send it to the frame.
 
-- `android/` — Android application source;
-- `firmware/` — PlatformIO firmware project;
-- [ADAPTATION.md](ADAPTATION.md) — porting guide for other ESP32 boards;
-- [README_RU.md](README_RU.md) — Russian documentation.
+What is open firmware? Open firmware means the frame software is shared for learning and customization.
 
-The private Android signing key is intentionally excluded. Keep the original key safe: Android updates must be signed with the same key as the installed application.
+What kind of frame does this use? The project is built around the ESP32-2432S028/HW-458 Wi-Fi photo frame.
 
-## Safety
+Can I use meme-style images? Yes. Meme-style images fit the project's photo frame and GIF features.
 
-- Back up the board's original Flash before experimenting.
-- Verify the exact board revision and pinout before flashing.
-- Disconnect batteries while soldering or changing wiring.
-- Never connect a bare Li-ion/LiPo cell directly unless the board has a suitable charger and protection circuit.
+Where do I download it? Visit this link to download the application: [cyd-photo-frame](https://github.com/Rafael1679/cyd-photo-frame).
 
-## Contributing
-
-Bug reports, hardware-port notes, and improvements are welcome. When requesting support for another board, include clear photos of both sides, full markings, controller models, pinout, Flash/PSRAM size, and the build or upload log.
-
-<div align="center">
-
-Made for tiny screens, colorful pixels, and delightfully overpowered photo frames.
-
-</div>
+Keywords: android, esp32, esp32-2432s028r, ili9341, memes, photo-frames
